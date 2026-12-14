@@ -1,0 +1,35 @@
+{
+	"nodes":[
+		{"id":"a2fcdb82d74bb41f","type":"group","x":480,"y":-4600,"width":380,"height":300,"label":"Business Logic"},
+		{"id":"be02ca447bddf466","type":"text","text":"# Version 01\n## Cloud Native AI Harness","x":-468,"y":-5152,"width":368,"height":132},
+		{"id":"775dc686bb5d611d","type":"text","text":"Client / User","x":-630,"y":-4831,"width":250,"height":60},
+		{"id":"292a8a42b8c3ac3e","type":"text","text":"Frontrend","x":0,"y":-4831,"width":250,"height":60},
+		{"id":"3173fae6bb5f0637","type":"text","text":"Controller\n/Send_message , /Login","x":640,"y":-4831,"width":250,"height":59},
+		{"id":"f098a4af79197cef","type":"text","text":"harness","x":540,"y":-4460,"width":120,"height":60},
+		{"id":"79d542cc6f89bd18","type":"text","text":"Docker\n","x":680,"y":-4460,"width":117,"height":60},
+		{"id":"d86ec04aa7389dab","type":"text","text":"  **Service**\n","x":580,"y":-4540,"width":185,"height":50},
+		{"id":"c6ab278d03c170b5","type":"text","text":"***Neon Object Storage***","x":580,"y":-4380,"width":184,"height":60},
+		{"id":"d9ee570094aa7365","type":"text","text":"Data-Acces\n/Create , /Read , /update /Delete","x":0,"y":-4490,"width":290,"height":90},
+		{"id":"539cc253f6522e20","type":"text","text":"Data Base","x":24,"y":-4226,"width":250,"height":60},
+		{"id":"a91fe95d913a7a26","x":-440,"y":-3760,"width":200,"height":60,"type":"text","text":"# Controller\n"},
+		{"id":"d5faa09685aab54d","x":-440,"y":-3920,"width":294,"height":77,"type":"text","text":"# Business Logic\n"},
+		{"id":"673d3569f5c0b089","x":100,"y":-3850,"width":310,"height":240,"type":"text","text":"## Create_Sandbox()\n## agent_loop()\n## Save_to_db()\n## Kill_the_container()\n## Return"},
+		{"id":"fdfe16c3464dd379","x":660,"y":-3320,"width":250,"height":60,"type":"text","text":"## Docker "},
+		{"id":"d1aa5ba8d6e43bbf","x":785,"y":-4140,"width":250,"height":60,"type":"text","text":"## Start Agent loop"},
+		{"id":"8e59acfbf8cb2c06","x":980,"y":-3920,"width":250,"height":60,"type":"text","text":"## Neon DB"},
+		{"id":"d91149fa6b54076f","x":809,"y":-3610,"width":371,"height":110,"type":"text","text":"## Save Context for other llm using object storage"}
+	],
+	"edges":[
+		{"id":"da94d6a6e104e676","fromNode":"775dc686bb5d611d","fromSide":"right","toNode":"292a8a42b8c3ac3e","toSide":"left","color":"1","label":"prompt"},
+		{"id":"e9a37621a1acd77b","fromNode":"292a8a42b8c3ac3e","fromSide":"top","toNode":"775dc686bb5d611d","toSide":"top","label":"Get /Response"},
+		{"id":"eeadbf40eab42469","fromNode":"292a8a42b8c3ac3e","fromSide":"right","toNode":"3173fae6bb5f0637","toSide":"left","fromEnd":"arrow","label":"login or prompt"},
+		{"id":"5551ac69f12c51fd","fromNode":"3173fae6bb5f0637","fromSide":"right","toNode":"a2fcdb82d74bb41f","toSide":"right","fromEnd":"arrow","label":"/CHAT"},
+		{"id":"8d0bc84179b71e61","fromNode":"d9ee570094aa7365","fromSide":"right","toNode":"a2fcdb82d74bb41f","toSide":"left","fromEnd":"arrow"},
+		{"id":"ca5a221b851aa4ae","fromNode":"d9ee570094aa7365","fromSide":"bottom","toNode":"539cc253f6522e20","toSide":"top","fromEnd":"arrow"},
+		{"id":"6c199ada513ecfa3","fromNode":"a91fe95d913a7a26","fromSide":"right","toNode":"673d3569f5c0b089","toSide":"left"},
+		{"id":"171e0eded811fd69","fromNode":"673d3569f5c0b089","fromSide":"right","toNode":"d1aa5ba8d6e43bbf","toSide":"left"},
+		{"id":"2efb9c041554a19b","fromNode":"673d3569f5c0b089","fromSide":"right","toNode":"8e59acfbf8cb2c06","toSide":"left"},
+		{"id":"38d1acbb95dc0223","fromNode":"673d3569f5c0b089","fromSide":"right","toNode":"fdfe16c3464dd379","toSide":"left","label":"Kill it upon\ncredit limit or the the task \nis finished"},
+		{"id":"c8f81adb61658943","fromNode":"673d3569f5c0b089","fromSide":"right","toNode":"d91149fa6b54076f","toSide":"left"}
+	]
+}
