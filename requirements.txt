@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+psycopg[binary]
+boto3
+pyjwt[crypto]
+httpx
+python-dotenv
+pytest

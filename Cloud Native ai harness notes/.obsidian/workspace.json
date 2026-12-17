@@ -11,14 +11,17 @@
             "id": "0ec5f969f2c1b5cb",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "canvas",
               "state": {
-                "file": "Core functionalities/Core Functionalities Notes.md",
-                "mode": "source",
-                "source": false
+                "file": "Core functionalities/Core Functionalities Diagram.canvas",
+                "viewState": {
+                  "x": 415.82975716046656,
+                  "y": -3439.6070099047993,
+                  "zoom": -0.7101447090139844
+                }
               },
-              "icon": "lucide-file",
-              "title": "Core Functionalities Notes"
+              "icon": "lucide-layout-dashboard",
+              "title": "Core Functionalities Diagram"
             }
           }
         ]
@@ -190,8 +193,8 @@
   },
   "active": "0ec5f969f2c1b5cb",
   "lastOpenFiles": [
-    "Core functionalities/Core Functionalities Diagram.canvas",
     "Core functionalities/Core Functionalities Notes.md",
+    "Core functionalities/Core Functionalities Diagram.canvas",
     "Core functionalities/Untitled.md",
     "Core functionalities",
     "Welcome.md"
