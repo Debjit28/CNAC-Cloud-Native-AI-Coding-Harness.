@@ -16,4 +16,5 @@ S3_REGION = os.environ["AWS_REGION"]
 S3_ACCESS_KEY = os.environ["AWS_ACCESS_KEY_ID"]
 S3_SECRET_KEY = os.environ["AWS_SECRET_ACCESS_KEY"]
 BUCKET = "uploads"
-LOCAL_ORIGIN = "http://localhost:8000"
+LOCAL_ORIGIN = os.getenv("ENV_VARIABLE_NAME" , "http://localhost:8000")
+REDIS_URL = os.getenv("REDIS_URL" , "redis://localhost:6379")
